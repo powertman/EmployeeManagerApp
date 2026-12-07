@@ -6,6 +6,7 @@ using EmployeeManagerApp.Data;
 
 public class EmployeesController : Controller
 {
+
     private readonly ApplicationDbContext _context;
 
     public EmployeesController(ApplicationDbContext context)

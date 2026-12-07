@@ -35,3 +35,4 @@ namespace EmployeeManagerApp.Tests
 }
 
 //retested after deleting the project accidentally
+//take note that the test cases are still valid and should pass if the Employee class is implemented correctly.
