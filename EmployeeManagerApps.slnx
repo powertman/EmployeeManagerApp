@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeManagerApp.Tests/EmployeeManagerApp.Tests.csproj" />
+  <Project Path="EmployeeManagerApps/EmployeeManagerApps.csproj" />
+</Solution>
