@@ -18,7 +18,7 @@ namespace EmployeeManagerApp.Tests
             decimal actualBonus = employee.CalculateAnnualBonus();
 
             // 3. ASSERT: Verify the result matches our expectation
-            Assert.AreEqual(expectedBonus, actualBonus);
+            Assert.That(actualBonus, Is.EqualTo(expectedBonus));
         }
 
         [Test]
